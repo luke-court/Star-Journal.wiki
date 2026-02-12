@@ -1,1 +1,1 @@
-Welcome to the Star-Journal wiki!
+Welcome to the Star Journal wiki!
