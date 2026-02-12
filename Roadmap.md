@@ -1,4 +1,4 @@
-## currently Existing Features
+## Currently Existing Features
 
 - Track Regular Missions
 - Track Cargo Missions
